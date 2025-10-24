@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2> Javascript Classes </h2>
+        <p> How to use classes in Javascript </p>
+        <p id = "S1"></p>
+        <p id="S2"></p>
+        <script>
+            class student {
+                constructor(name, year) {
+                    this.name = name;
+                    this.year = year;
+                }
+
+                age() {
+                  let date = new Date();
+                  return date.getFullYear() - this.year; 
+                }
+            }
+            S1 = new student("John", 2014);
+            document.getElementById("S1").innerHTML = 
+           "My name is " + S1.name + " i am born in " + S1.year + " and my age is " + S1.age();
+
+            S2 = new student("Alice", 2016);    
+            document.getElementById("S2").innerHTML =
+                "My name is " + S2.name + " i am born in " + S2.year + " and my age is " + S2.age();
+        </script>
+    </body>
+</html>
